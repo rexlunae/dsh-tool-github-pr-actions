@@ -1,0 +1,8 @@
+# The dsh-tool-github-pr-actions bundle patch: add the model-facing
+# `github_pr_*` action tools (review / merge / close / reopen / update-branch).
+# One insert; activation is service-availability driven, so installing this
+# alongside dsh-tool-github composes both suites regardless of order.
+
+- insert:
+    - id: tool-github-pr-actions
+      name: dsh-tool-github-pr-actions
