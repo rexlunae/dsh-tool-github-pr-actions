@@ -69,4 +69,4 @@ Token scope: everything here needs `repo` (private repos) or `public_repo`.
 
 ## License
 
-MIT
+MITNC — see [LICENSE](LICENSE)
